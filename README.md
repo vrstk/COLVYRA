@@ -1,5 +1,8 @@
 # COLVYRA
 
+[**by VRSTK**](https://github.com/vrstk) · [vrstk.ru](https://vrstk.ru)
+
+
 Open-source Android file manager, gallery and virtual collections.
 
 ## Current: M5F (development)
